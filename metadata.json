@@ -1,0 +1,5 @@
+{
+  "name": "EyePursuit",
+  "description": "A minimalist eye tracking exercise tool featuring a moving high-contrast target with adjustable speed controls to help improve visual tracking and focus.",
+  "requestFramePermissions": []
+}
